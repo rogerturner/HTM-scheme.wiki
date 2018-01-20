@@ -20,11 +20,6 @@
 - [Symphony from Synapses: Neocortex as a Universal Dynamical Systems Modeller using Hierarchical Temporal Memory](http://arxiv.org/abs/1512.05245) Fergal Byrne
 - [Encoding Reality: Prediction-Assisted Cortical Learning Algorithm in Hierarchical Temporal Memory](http://arxiv.org/abs/1509.08255) Fergal Byrne
 - [Toward a Universal Cortical Algorithm: Examining Hierarchical Temporal Memory in Light of Frontal Cortical Function](http://arxiv.org/abs/1411.4702) Michael Ferrier
-- [How to build a General Intelligence: An interpretation of the biology](http://blog.agi.io/2016/01/how-to-build-general-intelligence.html) Rawlinson & Kowadlo. A theory of function and information flow in the cortex/thalamus.
-
-## General Intelligence
-
-* [How to build a General Intelligence: What we think we already know](http://blog.agi.io/2015/10/how-to-build-general-intelligence-what.html) Rawlinson & Kowadlo. An attempt to lay out axioms of Artificial General Intelligence, and describe the needed components.
 
 ## Other lists of HTM related papers
 
@@ -32,11 +27,9 @@
 
 - In the nupic.research repository, Numenta maintains an annotated bibliography that contains very short descriptions of how some of these Neuroscience papers relate to HTM theory: https://github.com/numenta/nupic.research/blob/master/docs/bibliography/htm_bibliography.pdf
 
-
 For those interested there is also a very useful [in-depth annotated bibliography being maintained in nupic.research](https://github.com/numenta/nupic.research/tree/master/docs/bibliography). If you are a Mendeley user, you can [go to this link](http://www.mendeley.com/groups/4799871/htm-neuroscience-papers/) and click on the "follow" button to get updates to the list of papers.
 
 ## Neuroscience Books
-
 
 ### Introductory Books
 
@@ -120,7 +113,6 @@ _Notes: This research paper demonstrated that the primary visual cortex are stro
 _Notes: This review paper discussed a framework to understand attention and identifies four processes fundamental to attention: working memory, top-down control, competitive selection, and bottom-up filtering._
 
 #### Referenced in On Intelligence
-
 
 * Mountcastle, Vernon B. _An Organizing Principle for Cerebral Function: The Unit Model and the Distributed System,_ in Gerald M. Edelman and Vernon B. Mountcastle, eds., The Mindful Brain (Cambridge, Mass.: MIT Press, 1978).
 * Creutzfeldt, Otto D. _Generality of the Functional Structure of the Neocortex,_ Naturwissenschaften, vol. 64 (1977): pp. 507-517.
