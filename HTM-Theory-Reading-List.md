@@ -1,7 +1,3 @@
-## Sensory Processing
-
-- [Eye, Brain, and Vision](http://hubel.med.harvard.edu/book/bcontex.htm), by David Hubel
-
 ## HTM-related Papers
 
 ### Numenta
@@ -57,6 +53,8 @@ _Notes: General neuroscience reference book. It's a classic text book and contai
 _Notes: As suggested by Jeff Hawkins on the [mailing list](http://nupic.markmail.org/message/pc6h2k2jgcl5qel3) - "It is a beautiful book and well written.  It will give you a good overview of the cortex but not a clue as to how it works."_
 
 ### More specific books
+
+* [Eye, Brain, and Vision](http://hubel.med.harvard.edu/book/bcontex.htm), by David Hubel
 
 * Sherman, S. Murray, and Rainer W. Guillery. _Functional Connections of Cortical Areas: A New View from the Thalamus_. MIT Press, 2013. ISBN-10: 0262019302 | ISBN-13: 978-0262019309. 
 
