@@ -1,3 +1,5 @@
+(Copied from https://discourse.numenta.org/t/htm-theory-reading-list/160/1, updated with Numenta papers January 2018)
+
 ## HTM-related Papers
 
 ### Numenta
