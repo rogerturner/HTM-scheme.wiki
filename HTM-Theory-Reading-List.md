@@ -1,26 +1,29 @@
-This is a community-maintained [wiki](https://en.wikipedia.org/wiki/Wiki). Feel free to add something but try to keep a consistent format.
-
 ## Sensory Processing
 
-- [Eye, Brain, and Vision](http://hubel.med.harvard.edu/book/bcontex.htm), by David Hubel (contributed by @karchie)
+- [Eye, Brain, and Vision](http://hubel.med.harvard.edu/book/bcontex.htm), by David Hubel
 
 ## HTM-related Papers
 
 ### Numenta
 
-- [Biological and Machine Intelligence](http://numenta.com/biological-and-machine-intelligence/) (an evolving text being written by Numenta engineers, contains [pseudocode for most recent algorithms](https://discourse.numenta.org/t/biological-and-machine-intelligence-bami/283/2?u=rhyolight))
-- [[1601.00720] How do neurons operate on sparse distributed representations? A mathematical theory of sparsity, neurons and active dendrites](http://arxiv.org/abs/1601.00720)
-- [[1512.05463] Continuous online sequence learning with an unsupervised neural network model](http://arxiv.org/abs/1512.05463) Yuwei Cui, Subutai Ahmad, Jeff Hawkins
-- [[1511.00083] Why Neurons Have Thousands of Synapses, A Theory of Sequence Memory in Neocortex](http://arxiv.org/abs/1511.00083) Jeff Hawkins, Subutai Ahmad
-- [[1503.07469] Properties of Sparse Distributed Representations and their Application to Hierarchical Temporal Memory](http://arxiv.org/abs/1503.07469) Subutai Ahmad, Jeff Hawkins
+(see https://www.numenta.com/papers/)
 
+- [A Theory of How Columns in the Neocortex Enable Learning the Structure of the World](https://doi.org/10.3389/fncir.2017.00081) Frontiers in Neural Circuits (2017). Jeff Hawkins, Subutai Ahmad & Yuwei Cui
+- [Why Neurons Have Thousands of Synapses, A Theory of Sequence Memory in Neocortex](https://doi.org/10.3389/fncir.2016.00023) Frontiers in Neural Circuits (2016). Jeff Hawkins, Subutai Ahmad
+- [The HTM Spatial Pooler—A Neocortical Algorithm for Online Sparse Distributed Coding](https://doi.org/10.3389/fncom.2017.00111) Frontiers in Neuroscience (2017). Yuwei Cui, Subutai Ahmad & Jeff Hawkins
+- [Unsupervised Real-Time Anomaly Detection for Streaming Data](https://doi.org/10.1016/j.neucom.2017.04.070) Neurocomputing (2017). Subutai Ahmad, Alexander Lavin, Scott Purdy, Zuha Agha
+- [Continuous online sequence learning with an unsupervised neural network model](https://doi.org/10.1162/NECO_a_00893) Neural Computation 28, 2474–2504 (2016). Yuwei Cui, Subutai Ahmad, Jeff Hawkins
+- [Untangling Sequences: Behavior vs. External Causes](https://doi.org/10.1101/190678) Subutai Ahmad, Jeff Hawkins
+- [How do neurons operate on sparse distributed representations? A mathematical theory of sparsity, neurons and active dendrites](http://arxiv.org/abs/1601.00720) Subutai Ahmad & Jeff Hawkins
+- [Properties of Sparse Distributed Representations and their Application to Hierarchical Temporal Memory](http://arxiv.org/abs/1503.07469) Subutai Ahmad, Jeff Hawkins
+- [Biological and Machine Intelligence](http://numenta.com/biological-and-machine-intelligence/) (an evolving text being written by Numenta engineers, contains pseudocode for some older algorithms)
 
 ### Others
 
-- [[1601.06116] A Mathematical Formalization of Hierarchical Temporal Memory Cortical Learning Algorithm's Spatial Pooler](http://arxiv.org/abs/1601.06116) James Mnatzaganian, Ernest Fokoué, Dhireesha Kudithipudi
-- [[1512.05245] Symphony from Synapses: Neocortex as a Universal Dynamical Systems Modeller using Hierarchical Temporal Memory](http://arxiv.org/abs/1512.05245) Fergal Byrne
-- [[1509.08255] Encoding Reality: Prediction-Assisted Cortical Learning Algorithm in Hierarchical Temporal Memory](http://arxiv.org/abs/1509.08255) Fergal Byrne
-- [[1411.4702] Toward a Universal Cortical Algorithm: Examining Hierarchical Temporal Memory in Light of Frontal Cortical Function](http://arxiv.org/abs/1411.4702) Michael Ferrier
+- [A Mathematical Formalization of Hierarchical Temporal Memory Cortical Learning Algorithm's Spatial Pooler](http://arxiv.org/abs/1601.06116) James Mnatzaganian, Ernest Fokoué, Dhireesha Kudithipudi
+- [Symphony from Synapses: Neocortex as a Universal Dynamical Systems Modeller using Hierarchical Temporal Memory](http://arxiv.org/abs/1512.05245) Fergal Byrne
+- [Encoding Reality: Prediction-Assisted Cortical Learning Algorithm in Hierarchical Temporal Memory](http://arxiv.org/abs/1509.08255) Fergal Byrne
+- [Toward a Universal Cortical Algorithm: Examining Hierarchical Temporal Memory in Light of Frontal Cortical Function](http://arxiv.org/abs/1411.4702) Michael Ferrier
 - [How to build a General Intelligence: An interpretation of the biology](http://blog.agi.io/2016/01/how-to-build-general-intelligence.html) Rawlinson & Kowadlo. A theory of function and information flow in the cortex/thalamus.
 
 ## General Intelligence
@@ -33,12 +36,6 @@ This is a community-maintained [wiki](https://en.wikipedia.org/wiki/Wiki). Feel 
 
 - In the nupic.research repository, Numenta maintains an annotated bibliography that contains very short descriptions of how some of these Neuroscience papers relate to HTM theory: https://github.com/numenta/nupic.research/blob/master/docs/bibliography/htm_bibliography.pdf
 
-
-* * *
-# From old wiki:
-* * *
-
-This page contains a list of reading materials for further self-education on neuroscience and HTM.  
 
 For those interested there is also a very useful [in-depth annotated bibliography being maintained in nupic.research](https://github.com/numenta/nupic.research/tree/master/docs/bibliography). If you are a Mendeley user, you can [go to this link](http://www.mendeley.com/groups/4799871/htm-neuroscience-papers/) and click on the "follow" button to get updates to the list of papers.
 
@@ -140,15 +137,3 @@ _Notes: Papers mentioned in the back of Jeff's book, "On Intelligence"_
 #### Other
 
 * Bartlett Mel has written the most important papers on the local dendritic properties we use in the CLA.  These are technical.
-
-***
-
-## Free Courses (not specific to HTM/CLA)
-
-* Coursera: [Computational Neuroscience](https://class.coursera.org/compneuro-002) by Rajesh P. N. Rao, Adrienne Fairhall (University of Washington)
-
-_Excellent introduction to neuroscience from a computational point of view._
-
-* Coursera: [Neural Networks for Machine Learning](https://www.coursera.org/course/neuralnets) by Geoffrey Hinton (University of Toronto)
-
-_Geoffrey Hinton is one of the leading experts on Deep Learning Networks._
