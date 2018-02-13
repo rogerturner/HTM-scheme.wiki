@@ -7,6 +7,7 @@
 (see https://www.numenta.com/papers/)
 
 - [A Theory of How Columns in the Neocortex Enable Learning the Structure of the World](https://doi.org/10.3389/fncir.2017.00081) Frontiers in Neural Circuits (2017). Jeff Hawkins, Subutai Ahmad & Yuwei Cui 
+
     (see https://github.com/numenta/htmpapers for link to code used in paper)
 - [Why Neurons Have Thousands of Synapses, A Theory of Sequence Memory in Neocortex](https://doi.org/10.3389/fncir.2016.00023) Frontiers in Neural Circuits (2016). Jeff Hawkins, Subutai Ahmad
 - [The HTM Spatial Pooler—A Neocortical Algorithm for Online Sparse Distributed Coding](https://doi.org/10.3389/fncom.2017.00111) Frontiers in Neuroscience (2017). Yuwei Cui, Subutai Ahmad & Jeff Hawkins
